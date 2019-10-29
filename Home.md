@@ -1,1 +1,1 @@
- - [JSON Schema Semantics](https://github.com/informatics-isi-edu/protein-database/wiki/JSON-schema-sematics)
+ - [JSON Schema Semantics](https://github.com/informatics-isi-edu/protein-database/wiki/JSON-schema-semantics)
