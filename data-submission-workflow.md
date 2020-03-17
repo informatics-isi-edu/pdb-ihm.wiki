@@ -1,1 +1,15 @@
 Detail of what scripts need to be called and what tables each script need to update.
+
+### mmCIF file processing
+- Convert CIF to mmCIF using MAXIT:  `maxit -input inputfile -output outputfile -o 8`
+- Copy outputfile from step (a) to rcsb/db/tests-validate/test-output/ihm-files
+- Convert mmCIF to JSON using py-rcsb_db: `python3 rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py`
+Requirements for step c:
+  - Pre-configure rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py
+  - Pre-configure exdb-config-example-ihm.yml in rcsb/db/config
+  - Pre-configure rcsb/db/define/SchemaDefBuild.py
+  - Pre-configure CACHE/data_type_and_coverage/scan-ihm_dev-type-map.json by running repo_scan_cli
+  - Pre-configure ihm-extension.dic in CACHE/dictionaries
+  - Copy outputfile from step a to rcsb/db/tests-validate/test-output/ihm-files (step b)
+  - Output JSON file in rcsb/db/tests-validate/test-output
+- Use JSON file to populate tables
