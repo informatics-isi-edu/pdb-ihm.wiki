@@ -13,3 +13,7 @@ Requirements for step c:
   - Copy outputfile from step a to rcsb/db/tests-validate/test-output/ihm-files (step b)
   - Output JSON file in rcsb/db/tests-validate/test-output
 - Use JSON file to populate tables
+
+### Upload File processing
+- 
+- 
