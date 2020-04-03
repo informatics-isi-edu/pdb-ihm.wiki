@@ -17,4 +17,4 @@ Requirements for step c:
 ### Upload File processing (Step 4)
 - Check out a file from Upload_File table that hasn't been processed.
 - Retrieves the file from hatrac.
-- Populates the file's corresponding table (using the File_Type) with the file content. Make sure that a foreign key fro each individual row to the Upload_File is added. 
+- Populates the file's corresponding table (using the File_Type) with the file content. Make sure that a foreign key for each individual row to the Upload_File is added. 
