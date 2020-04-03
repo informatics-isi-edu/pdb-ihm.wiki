@@ -5,7 +5,7 @@ Detail of what scripts need to be called and what tables each script need to upd
   - Requires Biopython, python-ihm and make-mmcif.py
 - Copy output.cif from the previous step to rcsb/db/tests-validate/test-output/ihm-files
 - Convert mmCIF to JSON using py-rcsb_db: `python3 rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py`
-Requirements for step c:
+Requirements for this step:
   - Pre-configure rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py
   - Pre-configure exdb-config-example-ihm.yml in rcsb/db/config
   - Pre-configure rcsb/db/define/SchemaDefBuild.py
