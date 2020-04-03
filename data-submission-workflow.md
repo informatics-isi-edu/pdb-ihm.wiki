@@ -1,7 +1,7 @@
 Detail of what scripts need to be called and what tables each script need to update.
 
 ### mmCIF file processing (Step 2)
-- Convert PDB or CIF to mmCIF using python-ihm: python3 make-mmcif.py
+- Convert PDB or CIF to mmCIF using python-ihm: `python3 make-mmcif.py`
   - Requires Biopython and make-mmcif.py
 - Copy output.cif from step (a) to rcsb/db/tests-validate/test-output/ihm-files
 - Convert mmCIF to JSON using py-rcsb_db: `python3 rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py`
