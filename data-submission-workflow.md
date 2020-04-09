@@ -16,20 +16,21 @@ Detail of what scripts need to be called and what tables each script need to upd
   2. pip install 
 
 ### Workflow detail
-- Convert PDB or CIF to mmCIF using [python-ihm](https://github.com/ihmwg/python-ihm): `python3 make-mmcif.py`
-  - Requires [Biopython](https://biopython.org) and make-mmcif.py
-- Copy output.cif from the previous step to rcsb/db/tests-validate/test-output/ihm-files
+- Convert PDB or CIF to mmCIF using [python-ihm](https://github.com/ihmwg/python-ihm): `python3 make-mmcif.py input.cif`
+Requirements for this step: 
+  - [Biopython](https://biopython.org) 
+  - make-mmcif.py (provided by Brinda)
+  - Input cif file (input.cif)
+- Copy output.cif from the previous step to py-rcsb_db/rcsb/db/tests-validate/test-output/ihm-files
 - Convert mmCIF to JSON using [py-rcsb_db](https://github.com/rcsb/py-rcsb_db): `python3 rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py`
 Requirements for this step:
   - Brinda will provide the followings files that need to be properly installed: 
     - a python script i.e. rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py
-    - Pre-configure exdb-config-example-ihm.yml in rcsb/db/config
-    - Pre-configure rcsb/db/define/SchemaDefBuild.py
-    - Pre-configure CACHE/data_type_and_coverage/scan-ihm_dev-type-map.json by running repo_scan_cli
-    - Pre-configure ihm-extension.dic in CACHE/dictionaries
-    - Copy outputfile from step a to rcsb/db/tests-validate/test-output/ihm-files (step b)
-    - Output JSON file in rcsb/db/tests-validate/test-output
-    - Use JSON file to populate tables
+    - a yml file i.e., rcsb/db/config/exdb-config-example-ihm.yml
+    - a json file i.e., CACHE/data_type_and_coverage/scan-ihm_dev-type-map.json
+    - IHM dictionary file i.e., ihm-extension.dic in CACHE/dictionaries
+- Output JSON file in rcsb/db/tests-validate/test-output
+- Use JSON file to populate tables
 
 
 ### Upload File processing (Step 4)
