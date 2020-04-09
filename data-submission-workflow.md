@@ -22,8 +22,7 @@ Requirements for this step:
   - make-mmcif.py (provided by Brinda)
   - Input CIF file (e.g., input.cif) uploaded by user
 - Copy output.cif from the previous step to py-rcsb_db/rcsb/db/tests-validate/test-output/ihm-files
-- Convert mmCIF to JSON using [py-rcsb_db](https://github.com/rcsb/py-rcsb_db): `python3 rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py`
-
+- Convert mmCIF to JSON using [py-rcsb_db](https://github.com/rcsb/py-rcsb_db): `python3 rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py` 
 Requirements for this step:
   - Brinda will provide the followings files that need to be properly installed: 
     - a python script i.e. rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py
