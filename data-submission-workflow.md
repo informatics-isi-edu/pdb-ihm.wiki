@@ -31,6 +31,25 @@ Requirements for this step:
     - IHM dictionary file i.e., ihm-extension.dic in CACHE/dictionaries
 - Output JSON file in rcsb/db/tests-validate/test-output
 - Use JSON file to populate tables
+  - struct
+  - entity
+  - entity_poly
+  - entity_poly_seq
+  - pdbx_poly_seq_scheme
+  - chem_comp
+  - atom_type
+  - struct_asym
+  - ihm_entity_poly_segment
+  - ihm_struct_assmebly
+  - ihm_struct_assembly_details
+  - ihm_model_representation
+  - ihm_model_representation_details
+  - ihm_modeling_protocol
+  - ihm_model_list
+  - ihm_model_group
+  - ihm_model_group_link
+
+
 
 
 ### Upload File processing (Step 4)
