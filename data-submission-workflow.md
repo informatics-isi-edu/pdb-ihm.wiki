@@ -8,12 +8,10 @@ Detail of what scripts need to be called and what tables each script need to upd
     - Brinda gives a hello world script similar to testSchemaDataPrepValidateIHM.py (with the goal to test that the installation is proper)
  
 #### Installation Instruction for python-ihm
-  1. 
-  2. 
+  1. pip install ihm
 
-#### Installation Instruction for RCSB
-  1. git clone 
-  2. pip install 
+#### Installation Instruction for biopython
+  1. pip install biopython
 
 ### Workflow detail
 - Convert PDB or CIF to mmCIF using [python-ihm](https://github.com/ihmwg/python-ihm): `python3 make-mmcif.py input.cif`
