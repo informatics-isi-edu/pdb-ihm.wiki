@@ -17,6 +17,12 @@ Detail of what scripts need to be called and what tables each script need to upd
   1. yum install cmake
   2. pip install mmcif
 
+#### Installation Instruction for rcsb
+  1. yum install mariadb-devel
+  2. git clone --recurse-submodules https://github.com/rcsb/py-rcsb_db.git
+  3. cd py-rcsb_db
+  4. pip install .
+
 ### Workflow detail
 - Convert PDB or CIF to mmCIF using [python-ihm](https://github.com/ihmwg/python-ihm): `python3 make-mmcif.py input.cif`
 Requirements for this step: 
