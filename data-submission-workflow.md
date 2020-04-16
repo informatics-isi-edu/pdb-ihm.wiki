@@ -13,6 +13,10 @@ Detail of what scripts need to be called and what tables each script need to upd
 #### Installation Instruction for biopython
   1. pip install biopython
 
+#### Installation Instruction for mmcif
+  1. yum install cmake
+  2. pip install mmcif
+
 ### Workflow detail
 - Convert PDB or CIF to mmCIF using [python-ihm](https://github.com/ihmwg/python-ihm): `python3 make-mmcif.py input.cif`
 Requirements for this step: 
