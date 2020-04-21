@@ -60,7 +60,7 @@ Requirements for this step:
   - atom_type
   - struct_asym
   - ihm_entity_poly_segment
-  - ihm_struct_assmebly
+  - ihm_struct_assembly
   - ihm_struct_assembly_details
   - ihm_model_representation
   - ihm_model_representation_details
