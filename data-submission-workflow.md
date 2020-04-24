@@ -18,10 +18,14 @@ Detail of what scripts need to be called and what tables each script need to upd
   2. pip install mmcif
 
 #### Installation Instruction for rcsb
-  1. yum install mariadb-devel
-  2. git clone --recurse-submodules https://github.com/rcsb/py-rcsb_db.git
-  3. cd py-rcsb_db
-  4. pip install .
+  1. pip install rcsb.utils.io
+  2. pip install rcsb.utils.chemref
+  3. pip install rcsb.utils.ec
+  4. pip install rcsb.utils.seq
+  5. pip install rcsb.utils.struct
+  6. pip install rcsb.utils.taxonomy
+  7. pip install rcsb.utils.multiproc
+
 
 ### Workflow detail
 - Convert PDB or CIF to mmCIF using [python-ihm](https://github.com/ihmwg/python-ihm): 
