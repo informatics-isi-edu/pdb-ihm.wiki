@@ -26,6 +26,7 @@ Detail of what scripts need to be called and what tables each script need to upd
   6. pip install rcsb.utils.taxonomy
   7. pip install rcsb.utils.multiproc
 
+Brinda has provided the `py-rcsb_db.tar.gz` file which contains the `rcsb/db` directory already configured to run the required scripts.
 
 ### Workflow detail
 - Convert PDB or CIF to mmCIF using [python-ihm](https://github.com/ihmwg/python-ihm): 
