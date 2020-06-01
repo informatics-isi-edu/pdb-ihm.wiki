@@ -61,23 +61,23 @@ Requirements for this step:
     - IHM dictionary file i.e., ihm-extension.dic in CACHE/dictionaries
 
 4. Use JSON file to populate tables
-  - struct
-  - entity
-  - entity_poly
-  - entity_poly_seq
-  - pdbx_poly_seq_scheme
-  - chem_comp
-  - atom_type
-  - struct_asym
-  - ihm_entity_poly_segment
-  - ihm_struct_assembly
-  - ihm_struct_assembly_details
-  - ihm_model_representation
-  - ihm_model_representation_details
-  - ihm_modeling_protocol
-  - ihm_model_list
-  - ihm_model_group
-  - ihm_model_group_link
+  - struct (editable)
+  - entity (editable)
+  - entity_poly (not editable)
+  - entity_poly_seq (not editable)
+  - pdbx_poly_seq_scheme (not editable)
+  - chem_comp (not editable)
+  - atom_type (not editable)
+  - struct_asym (not editable)
+  - ihm_entity_poly_segment (editable)
+  - ihm_struct_assembly (editable)
+  - ihm_struct_assembly_details (editable)
+  - ihm_model_representation (editable)
+  - ihm_model_representation_details (editable)
+  - ihm_modeling_protocol (editable)
+  - ihm_model_list (not editable)
+  - ihm_model_group (editable)
+  - ihm_model_group_link (editable)
 
 
 
