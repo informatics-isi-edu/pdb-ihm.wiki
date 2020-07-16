@@ -79,13 +79,14 @@ Requirements for this step:
   - ihm_model_group (editable)
   - ihm_model_group_link (editable)
 
-
-
-
 ### Upload File processing (Step 4)
 - Check out a file from Entry_Related_File table that hasn't been processed.
 - Retrieves the file from hatrac.
 - Populates the file's corresponding table (using the File_Type) with the file content. Make sure that a foreign key for each individual row to the Entry_Related_File is added. 
 
 ### Export entry into mmCIF File (export) 
-- 
+#### mmCIF validator
+ - Get `mmCIF dictionary software suite` from [RCSB software tools website](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/index.html). 
+ - Follow steps 1 and 2 in the [instructions](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source) for installation. 
+ - The serialized `sdb` file (`mmcif_ihm_vx.xx.sdb`) can be obtained from the [IHM-dictionary Git repository](https://github.com/ihmwg/IHM-dictionary). Brinda will provide the version that needs to be used, since the Deriva data model is a few versions behind the current dictionary version. 
+ - Execute command for validating mmCIF file (step 4): `./bin/CifCheck -f mmCIF_filename -dictSdb sdb_filename`
