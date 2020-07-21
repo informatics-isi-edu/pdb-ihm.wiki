@@ -1,4 +1,3 @@
-## Creating mmCIF files
 
 ### Requirements for extracting catalog data into mmCIF (to be used as an input to a separate pdb system)
 
