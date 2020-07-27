@@ -24,6 +24,32 @@ Note: Not all entries will have all of the the above tables.
    - `;` has to be in the beginning of the line. 
    - The text does not have to start right after the first `;`
    - In the example below (`entity_poly` table), the first `;*;` is for `_entity_poly.pdbx_seq_one_letter_code ` and the second `;*;` is for `_entity_poly.pdbx_seq_one_letter_code_can`
+```
+-- valid
+;multi-line text
+;
+
+-- valid (prefer)
+; multi-line text
+;
+
+-- valid (empty line can be used anywhere in the file)
+; multi-line text
+;
+
+"next column value"
+
+-- valid
+; multi-line text
+
+;
+
+-- valid (but don't recommend)
+; 
+multi-line text
+;
+
+```
  - If the text contains single quotes, then they can be enclosed within double quotes and vice versa. If the text contains both single and double quotes, then they are enclosed within `;` like multi-line texts. 
  - `#` identifies a commented line and can be used to add empty lines between tables
  - When vocab tables are used, the corresponding values should be used to populate the mmCIF tables (see `entity.type` in the example below) 
