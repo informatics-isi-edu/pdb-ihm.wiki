@@ -36,6 +36,7 @@ Brinda has provided the `py-rcsb_db.tar.gz` file which contains the `rcsb/db` di
 
 python3 make-mmcif.py input.cif
 ```
+Note: This package is used for converting mmCIF that can be converted to JSON and loaded into ermRest. This is not used to create mmCIF in the submission workflow. 
 
 Requirements for this step: 
   - [Biopython](https://biopython.org) 
