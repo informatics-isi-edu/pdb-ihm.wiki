@@ -26,7 +26,16 @@ Detail of what scripts need to be called and what tables each script need to upd
   6. pip install rcsb.utils.taxonomy
   7. pip install rcsb.utils.multiproc
 
-Brinda has provided the `py-rcsb_db.tar.gz` file which contains the `rcsb/db` directory already configured to run the required scripts.
+The latest version of `py-rcsb_db.tar.gz` file which contains the `rcsb/db` directory already configured to run the required scripts is available 
+on the [salilab](https://salilab.org/~arthur/ihmv/packages/) server (managed by Arthur).
+
+#### Installation Instruction for IHMValidation
+The deployment of IHMValidation pipeline requires several actions:
+  1. Download pre-built binary image with 3rd party dependencies
+  2. Pull IHMValidation code from github repo
+  3. Create a neccesary directory structure
+
+The exact commands are available in IHMValidation deployment [script](https://github.com/salilab/IHMValidation/blob/dev_2.0/docker/deploy.sh) and were already incorporated in the `[dev](https://github.com/informatics-isi-edu/pdb-ihm/blob/3d7984facf1a52a60f5eb4f30598b8e119265ad5/scripts/ubuntu/workflow-dev/deploy-dev.sh#L18-L30)` and `[prod](https://github.com/informatics-isi-edu/pdb-ihm/blob/3d7984facf1a52a60f5eb4f30598b8e119265ad5/scripts/ubuntu/workflow-prod/deploy-prod.sh#L22-L34)` deployment scripts.
 
 ### Workflow detail
 
@@ -91,3 +100,9 @@ Requirements for this step:
  - Follow steps 1 and 2 in the [instructions](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source) for installation. 
  - The serialized `sdb` file (`mmcif_ihm_vx.xx.sdb`) can be obtained from the [IHM-dictionary Git repository](https://github.com/ihmwg/IHM-dictionary). Brinda will provide the version that needs to be used, since the Deriva data model is a few versions behind the current dictionary version. 
  - Execute command for validating mmCIF file (step 4): `./bin/CifCheck -f mmCIF_filename -dictSdb sdb_filename`
+
+### Generate validation report
+To generate a validation report run the following command as the `pdbihm` user from `/mnt/vdb1/pdbihm` folder:
+```
+singularity exec --pid --bind IHMValidation/:/opt/IHMValidation,input:/ihmv/input,output:/ihmv/output,cache:/ihmv/cache ihmv_20231222.sif /opt/IHMValidation/ihm_validation/ihm_validator.py --output-root /ihmv/output --cache-root /ihmv/cache --force -f input/mmCIF_filename
+```
