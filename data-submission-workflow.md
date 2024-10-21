@@ -26,7 +26,18 @@ Note: The above packages can be installed from PyPi. Alternatively, the latest v
 on the [salilab](https://salilab.org/~arthur/ihmv/packages/) server (managed by Arthur).
 
 #### Installation Instruction for CifCheck
+- Following the [instruction](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source) from [RCSB Software Tools](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source)
+  OR
+- Install from source through `git clone --recurse-submodules  https://github.com/rcsb/cpp-dict-pack.git` then
+```
+  cd cpp-dict-pack
+  mkdir build
+  cd build
+  cmake .. -DMINIMAL_DICTS=ON
+  make
+  # This processing will generate a bin folder under build 
 
+```
 
 #### Installation Instruction for IHMValidation
 The deployment of IHMValidation pipeline requires several actions:
