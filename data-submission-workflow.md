@@ -2,15 +2,11 @@ Detail of what scripts need to be called and what tables each script need to upd
 
 ## mmCIF file processing (Step 2)
 
-### Installation
- - To do: 
-    - Brinda is going to send the Git repo with instruction on how to install library
-    - Brinda gives a hello world script similar to testSchemaDataPrepValidateIHM.py (with the goal to test that the installation is proper)
- 
-#### Installation Instruction for python-ihm
+### Installation 
+#### Installation Instruction for python-ihm 
   1. pip install ihm
 
-#### Installation Instruction for biopython
+#### Installation Instruction for biopython (no longer needed)
   1. pip install biopython
 
 #### Installation Instruction for mmcif
@@ -26,8 +22,11 @@ Detail of what scripts need to be called and what tables each script need to upd
   6. pip install rcsb.utils.taxonomy
   7. pip install rcsb.utils.multiproc
 
-The latest version of `py-rcsb_db.tar.gz` file which contains the `rcsb/db` directory already configured to run the required scripts is available 
+Note: The above packages can be installed from PyPi. Alternatively, the latest version of `py-rcsb_db.tar.gz` file which contains the `rcsb/db` directory already configured to run the required scripts is available 
 on the [salilab](https://salilab.org/~arthur/ihmv/packages/) server (managed by Arthur).
+
+#### Installation Instruction for CifCheck
+
 
 #### Installation Instruction for IHMValidation
 The deployment of IHMValidation pipeline requires several actions:
