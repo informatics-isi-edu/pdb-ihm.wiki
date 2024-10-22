@@ -29,7 +29,7 @@ Note: The above packages can be installed from PyPi.
 In addition, the latest version of `py-rcsb_db.tar.gz` file which contains the `rcsb/db` directory already configured to run the required scripts is available on the [salilab](https://salilab.org/~arthur/ihmv/packages/) server (managed by Arthur).
 
 #### Installation Instruction for CifCheck
-- Following the [instruction](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source) from [RCSB Software Tools](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source)
+- Following the [instruction](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source) from [RCSB Software Tools](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source) (only the first two steps for download and build)
   OR
 - Install from source through `git clone --recurse-submodules  https://github.com/rcsb/cpp-dict-pack.git` then
 ```
