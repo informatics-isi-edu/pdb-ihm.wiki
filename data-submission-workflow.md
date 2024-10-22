@@ -13,7 +13,7 @@ Detail of what scripts need to be called and what tables each script need to upd
   1. yum install cmake
   2. pip install mmcif
 
-#### Installation Instruction for rcsb
+#### Installation Instruction for rcsb utils
   1. pip install rcsb.utils.io
   2. pip install rcsb.utils.chemref
   3. pip install rcsb.utils.ec
@@ -21,9 +21,12 @@ Detail of what scripts need to be called and what tables each script need to upd
   5. pip install rcsb.utils.struct
   6. pip install rcsb.utils.taxonomy
   7. pip install rcsb.utils.multiproc
+  8. pip install rcsb.utils.validation
+  9. pip install rcsb.utils.config
 
-Note: The above packages can be installed from PyPi. Alternatively, the latest version of `py-rcsb_db.tar.gz` file which contains the `rcsb/db` directory already configured to run the required scripts is available 
-on the [salilab](https://salilab.org/~arthur/ihmv/packages/) server (managed by Arthur).
+Note: The above packages can be installed from PyPi. 
+
+In addition, the latest version of `py-rcsb_db.tar.gz` file which contains the `rcsb/db` directory already configured to run the required scripts is available on the [salilab](https://salilab.org/~arthur/ihmv/packages/) server (managed by Arthur).
 
 #### Installation Instruction for CifCheck
 - Following the [instruction](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source) from [RCSB Software Tools](https://sw-tools.rcsb.org/apps/MMCIF-DICT-SUITE/README-source)
