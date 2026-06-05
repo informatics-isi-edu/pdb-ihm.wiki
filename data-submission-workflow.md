@@ -54,34 +54,37 @@ The exact commands are available in IHMValidation deployment [script](https://gi
 
 1. Convert partial mmCIF (user uploaded file) to mmCIF using [python-ihm](https://github.com/ihmwg/python-ihm): 
 ```
-# From the scripts/make-mmCIF directory run:
+# pip3 install ihm
 
-python3 make-mmcif.py input.cif
+python3 -m ihm.util.make_mmcif --histidines <input cif file> <output cif file>
 ```
-Note: This package is used for converting mmCIF that can be converted to JSON and loaded into ermRest. This is not used to create mmCIF in the submission workflow. 
+Note: This package is used for converting mmCIF that can be converted to JSON and loaded into ermRest. It is also used by IHMValidation. This is not used to create mmCIF in the submission workflow. 
 
 Requirements for this step: 
-  - [Biopython](https://biopython.org) 
-  - make-mmcif.py (provided by Brinda)
   - Input CIF file (e.g., input.cif) uploaded by user
 
-2. Copy output.cif from the previous step to py-rcsb_db/rcsb/db/tests-validate/test-output/ihm-files
+2. Copy the <output cif file> from the previous step to the entry-specific location. 
 3. Convert mmCIF to JSON using [py-rcsb_db](https://github.com/rcsb/py-rcsb_db): 
 ```
-# From the scripts/make-json/py-rcsb_db directory run:
+# To generate JSON file from mmcif: 
 
-python3 rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py
+At DEPO:
+cd ~/path/to/py-rcsb_db
+python3 rcsb/db/tests-validate/SchemaDataPrepValidateIhm.py -c rcsb/db/config/exdb-config-example-ihm-DEPO.yml -i ~/path/to/input.cif -o ~/path/to/output.json -cc CACHE-DEPO
+
+At HOLD/REL:
+cd ~/path/to/py-rcsb_db
+python3 rcsb/db/tests-validate/SchemaDataPrepValidateIhm.py -c rcsb/db/config/exdb-config-example-ihm-HOLD-REL.yml -i ~/path/to/input.cif -o ~/path/to/output.json -cc CACHE-HOLD-REL
 ```
-
-Note: Output JSON files in `rcsb/db/tests-validate/test-output`
 
  
 Requirements for this step:
-  - Brinda will provide the followings files that need to be properly installed: 
-    - a python script i.e. rcsb/db/tests-validate/testSchemaDataPrepValidate-ihm.py
-    - a yml file i.e., rcsb/db/config/exdb-config-example-ihm.yml
-    - a json file i.e., CACHE/data_type_and_coverage/scan-ihm_dev-type-map.json
-    - IHM dictionary file i.e., ihm-extension.dic in CACHE/dictionaries
+  - Brinda will provide the following files that need to be properly installed: 
+    - a python script i.e. rcsb/db/tests-validate/SchemaDataPrepValidateIhm.py
+    - a yml config file i.e., rcsb/db/config/exdb-config-example-ihm-DEPO.yml or rcsb/db/config/exdb-config-example-ihm-HOLD-REL.yml
+    - a CACHE directory i.e., CACHE-DEPO or CACHE-HOLD-REL that has two important static content files
+      - a json file i.e., CACHE/data_type_and_coverage/scan-ihm_dev-type-map.json
+      - IHM dictionary file i.e., ihm-extension.dic in CACHE/dictionaries
 
 4. Use JSON file to populate tables
   - struct (editable)
